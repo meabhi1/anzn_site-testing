@@ -1,0 +1,80 @@
+2026-11-19 19:31:26-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:31:26-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:34:02-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:34:02-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:36:20-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:36:23-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:36:31-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:36:31-ERROR-Login Test Failed: Not moved to dashboard page
+assert 'dashboard' in 'https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout'
+ +  where 'https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout' = <selenium.webdriver.firefox.webdriver.WebDriver (session="a0d06cf9-4fd8-464a-bfc2-e1b2b25f964f")>.current_url
+2026-11-19 19:37:15-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:37:16-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:37:21-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:37:21-ERROR-Login Test Failed: Not moved to dashboard page
+assert 'dashboard' in 'https://www.amazon.in/ap/signin'
+ +  where 'https://www.amazon.in/ap/signin' = <selenium.webdriver.firefox.webdriver.WebDriver (session="63fae682-d11f-4555-acc4-b3a0027d64ed")>.current_url
+2026-11-19 19:39:48-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:39:51-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:39:56-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:39:56-ERROR-Login Test Failed: Not moved to dashboard page
+assert 'dashboard' in 'https://www.amazon.in/ap/signin'
+ +  where 'https://www.amazon.in/ap/signin' = <selenium.webdriver.firefox.webdriver.WebDriver (session="e5d4861a-127b-44a4-a745-87242c91432f")>.current_url
+2026-11-19 19:39:56-INFO-Failure screenshot saved at: Screenshots\Login
+2026-11-19 19:40:20-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:40:22-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:40:32-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:40:32-ERROR-Login Test Failed: Not moved to dashboard page
+assert 'dashboard' in 'https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout'
+ +  where 'https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout' = <selenium.webdriver.firefox.webdriver.WebDriver (session="c2223284-c520-4cdd-b24d-5d94999c4325")>.current_url
+2026-11-19 19:40:33-INFO-Failure screenshot saved at: Screenshots\Login
+2026-11-19 19:46:40-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:46:46-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:46:55-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:46:55-ERROR-Login Test Failed: Not on Amazon Home Page
+assert 'Your Amazon' in 'https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout'
+ +  where 'https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout' = <selenium.webdriver.firefox.webdriver.WebDriver (session="666295b7-fb92-4627-b3ce-5d7c7db02a6d")>.current_url
+2026-11-19 19:46:55-INFO-Failure screenshot saved at: Screenshots\Login
+2026-11-19 19:48:28-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:48:29-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:48:37-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:48:37-INFO-********** Login Test Passed Successfully **********
+2026-11-19 19:50:01-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:50:04-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:50:12-INFO-Landed on URL: https://www.amazon.in/gp/yourstore/home?path=%2Fgp%2Fyourstore%2Fhome&useRedirectOnSuccess=1&signIn=1&action=sign-out&ref_=nav_AccountFlyout_signout
+2026-11-19 19:50:12-INFO-Landed on Title: Your Amazon.in
+2026-11-19 19:50:12-INFO-Verifying redirect to dashboard URL
+2026-11-19 19:50:12-INFO-********** Login Test Passed Successfully **********
+2026-11-19 19:53:58-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 19:54:04-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 19:54:16-INFO-********** Login Test Passed Successfully **********
+2026-11-19 20:09:06-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 20:10:05-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 20:11:27-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 20:12:25-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 20:14:31-INFO-********** Starting TestLogin: test_login **********
+2026-11-19 20:14:37-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-19 20:14:45-ERROR-Login Test Failed: Not on {setup.title}
+assert 'Your Amazon.in' in 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in'
+ +  where 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in' = <selenium.webdriver.firefox.webdriver.WebDriver (session="1a922a78-cc50-4e17-bea3-1848221b6bfc")>.title
+2026-11-19 20:14:45-INFO-Failure screenshot saved at: Screenshots\Login
+2026-11-21 15:10:53-INFO-********** Starting TestLogin: test_login **********
+2026-11-21 15:10:59-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-21 15:11:14-ERROR-Login Test Failed: Not on {setup.title}
+assert 'Your Amazon.in' in 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in'
+ +  where 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in' = <selenium.webdriver.firefox.webdriver.WebDriver (session="e5f6a21b-f749-4912-b0c2-5159b2b25e8e")>.title
+2026-11-21 15:11:14-INFO-Failure screenshot saved at: Screenshots\Login
+2026-11-21 15:11:18-WARNING-The geckodriver version (0.36.0) detected in PATH at C:\Users\Abhijeet Jha\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\seleniumbase\drivers\geckodriver.exe might not be compatible with the detected firefox version (160.0.1); currently, geckodriver 0.37.1 is recommended for firefox 160.*, so it is advised to delete the driver in PATH and retry
+2026-11-21 15:14:52-INFO-********** Starting TestLogin: test_login **********
+2026-11-21 15:14:56-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-21 15:15:05-INFO-Landed on URL: https://www.amazon.in/?_encoding=UTF8&ref_=nav_ya_signin
+2026-11-21 15:15:05-INFO-Landed on Title: Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in
+2026-11-21 15:15:05-ERROR-Login Test Failed: Not on {setup.title}
+assert 'Your Amazon.in' in 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in'
+ +  where 'Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in' = <selenium.webdriver.firefox.webdriver.WebDriver (session="0ce800ea-716e-499a-b85e-251cae438bbe")>.title
+2026-11-21 15:15:05-INFO-Failure screenshot saved at: Screenshots\Login
+2026-11-21 15:16:40-INFO-********** Starting TestLogin: test_login **********
+2026-11-21 15:16:47-INFO-Attempting to log in with user: jha909abhijeet@gmail.com
+2026-11-21 15:16:55-INFO-Landed on URL: https://www.amazon.in/?_encoding=UTF8&ref_=nav_ya_signin
+2026-11-21 15:16:55-INFO-Landed on Title: Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in
+2026-11-21 15:16:55-INFO-********** Login Test Passed Successfully **********
